@@ -26,7 +26,6 @@ Por último, el sistema proporciona, en su version _premium_ (por 4.99€), los 
 <img src="https://imgur.com/GXilbZP.jpg" width="40%">
 <img src="https://imgur.com/uT6FtEH.jpg" width="40%">
 
-<img src="" width="40%">
 # KptnCook
 ## Funcionalidades
 
@@ -41,10 +40,10 @@ Sin embargo, esta aplicación es un poco más restrictiva en lo que a gestión d
 La aplicación enseña al usuario como puede realizar las recetas paso a paso.
 
 ## Screenshots de la aplicación:
-![](https://imgur.com/RBNr46e.png)
-![](https://imgur.com/ryjfZqp.png)
-![](https://imgur.com/AzNxIhJ.png)
-![](https://imgur.com/m0vpU6m.png)
+<img src="https://imgur.com/RBNr46e.png" width="40%">
+<img src="https://imgur.com/ryjfZqp.png" width="40%">
+<img src="https://imgur.com/AzNxIhJ.png" width="40%">
+<img src="https://imgur.com/m0vpU6m.png" width="40%">
 
 # Recipe Calendar
 
@@ -61,9 +60,8 @@ En esta aplicación debemos iniciar sesión para crear nuestras propias recetas.
 
 ## Screenshots de la aplicación:
 
-![](https://imgur.com/NpMOATa.png)
-![](https://imgur.com/5YFEq0Y.png)
-
+<img src="https://imgur.com/NpMOATa.png" width="40%">
+<img src="https://imgur.com/5YFEq0Y.png" width="40%">
 
 # Hatcook - Recetas de cocina
 ## Funcionalidades
@@ -81,10 +79,10 @@ Así mismo permite categorizar estas recetas según su tipo, y comentar las de o
 Actualmente se encuentra en la versión 5.1.1. Ha sido desarrollada por QUE COCINO HOY WEB S.L.
 
 ## Screenshots de la aplicación:
-![](https://imgur.com/58c7332e-e6f1-4581-b13a-c0e62f77cbcb)
-![](https://i.imgur.com/indzBkX.jpg)
-![](https://i.imgur.com/jkYeL0s.jpg)
-![](https://i.imgur.com/4M9lcQv.jpg)
+<img src="https://imgur.com/58c7332e-e6f1-4581-b13a-c0e62f77cbcb.jpeg" width="40%">
+<img src="https://i.imgur.com/indzBkX.jpg" width="40%">
+<img src="https://i.imgur.com/jkYeL0s.jpg" width="40%">
+<img src="https://i.imgur.com/4M9lcQv.jpg" width="40%">
 
 # Recetas Sanas
 ## Funcionalidades:
