@@ -22,12 +22,11 @@ Por último, el sistema proporciona, en su version _premium_ (por 4.99€), los 
 
 ## Screenshots de la aplicación:
 <img src="https://imgur.com/LdUaj9X.png" width="40%">
-![](https://imgur.com/LdUaj9X.png | width=100)
-![](https://imgur.com/79H5Sha.png | width=100)
-![](https://imgur.com/GXilbZP | width=100)
-![](https://imgur.com/uT6FtEH | width=100)
+<img src="https://imgur.com/79H5Sha.png" width="40%">
+<img src="https://imgur.com/GXilbZP" width="40%">
+<img src="https://imgur.com/uT6FtEH" width="40%">
 
-
+<img src="" width="40%">
 # KptnCook
 ## Funcionalidades
 
