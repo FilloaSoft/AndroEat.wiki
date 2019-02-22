@@ -23,8 +23,8 @@ Por último, el sistema proporciona, en su version _premium_ (por 4.99€), los 
 ## Screenshots de la aplicación:
 <img src="https://imgur.com/LdUaj9X.png" width="40%">
 <img src="https://imgur.com/79H5Sha.png" width="40%">
-<img src="https://imgur.com/GXilbZP" width="40%">
-<img src="https://imgur.com/uT6FtEH" width="40%">
+<img src="https://imgur.com/GXilbZP.jpg" width="40%">
+<img src="https://imgur.com/uT6FtEH.jpg" width="40%">
 
 <img src="" width="40%">
 # KptnCook
