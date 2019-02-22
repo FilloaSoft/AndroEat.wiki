@@ -79,7 +79,7 @@ Así mismo permite categorizar estas recetas según su tipo, y comentar las de o
 Actualmente se encuentra en la versión 5.1.1. Ha sido desarrollada por QUE COCINO HOY WEB S.L.
 
 ## Screenshots de la aplicación:
-<img src="https://imgur.com/58c7332e-e6f1-4581-b13a-c0e62f77cbcb.png" width="40%">
+<img src="https://i.imgur.com/6Cd5aux.png" width="40%">
 <img src="https://i.imgur.com/indzBkX.jpg" width="40%">
 <img src="https://i.imgur.com/jkYeL0s.jpg" width="40%">
 <img src="https://i.imgur.com/4M9lcQv.jpg" width="40%">
@@ -97,11 +97,11 @@ Permite además que, al pulsar en una receta, se autogenere la lista de compra q
 Actualmente se encuentra en la versión 1.1, y ha sido desarrollada por BE ONE MCP APPS S.L.
 
 ## Screenshots de la aplicación:
-![](https://i.imgur.com/u9nOuIw.png)
-![](https://i.imgur.com/owBRkU9.jpg)
-![](https://i.imgur.com/QtkZxwt.png)
-![](https://i.imgur.com/me0aHHZ.png)
-![](https://i.imgur.com/D23kPCU.png)
+<img src="https://i.imgur.com/u9nOuIw.png" width="40%">
+<img src="https://i.imgur.com/owBRkU9.jpg" width="40%">
+<img src="https://i.imgur.com/QtkZxwt.png" width="40%">
+<img src="https://i.imgur.com/me0aHHZ.png" width="40%">
+<img src="https://i.imgur.com/D23kPCU.png" width="40%">
 
 # Recetas Caseras de Cocina
 ## Funcionalidades:
@@ -120,10 +120,10 @@ Actualmente se encuentra en la Versión 3.0, y ha sido desarrollada por ALL IN C
 
 
 ## Screenshots de la aplicación:
-![](https://i.imgur.com/Fvtda4G.jpg)
-![](https://i.imgur.com/srREuxT.png)
-![](https://i.imgur.com/F1ARwTA.png)
-![](https://i.imgur.com/6TtoLc6.png)
+<img src="https://i.imgur.com/Fvtda4G.jpg" width="40%">
+<img src="https://i.imgur.com/srREuxT.png" width="40%">
+<img src="https://i.imgur.com/F1ARwTA.png" width="40%">
+<img src="https://i.imgur.com/6TtoLc6.png" width="40%">
 
 # Magic Fridge: Easy recipe idea and anti-waste
 
@@ -144,10 +144,11 @@ Al iniciar la App podemos aplicar un filtro general para vegetarianos, veganos, 
 - Compartir.
 
 ## Screenshots de la aplicación:
-![](https://imgur.com/xmQnq17.jpg)
-![](https://imgur.com/CaQqGpU.jpg)
-![](https://imgur.com/1hAWGY8.jpg)
-![](https://imgur.com/vwGpeIo.jpg)
+<img src="https://imgur.com/xmQnq17.jpg" width="40%">
+<img src="https://imgur.com/CaQqGpU.jpg" width="40%">
+<img src="https://imgur.com/1hAWGY8.jpg" width="40%">
+<img src="https://imgur.com/vwGpeIo.jpg" width="40%">
+
 # Open Food Facts - Consigue el NutriScore
 
 Aunque no se trata la temática de recetas, esta aplicación permite buscar un producto a partir de su código de barras. Además se permite añadir alérgenos y si se busca un producto que contiene dichos alérgenos nos avisa.
@@ -161,10 +162,10 @@ Aunque no se trata la temática de recetas, esta aplicación permite buscar un p
 
 
 ## Screenshots de la aplicación:
-![](https://imgur.com/ZARYksW.jpg)
-![](https://imgur.com/4UEwqNo.jpg)
-![](https://imgur.com/hzoO5bN.jpg)
-![](https://imgur.com/uK9HR1w.jpg)
+<img src="https://imgur.com/ZARYksW.jpg" width="40%">
+<img src="https://imgur.com/4UEwqNo.jpg" width="40%">
+<img src="https://imgur.com/hzoO5bN.jpg" width="40%">
+<img src="https://imgur.com/uK9HR1w.jpg" width="40%">
 
 # MyFitnessPal
 ## Descripción general
@@ -187,11 +188,11 @@ Referencia: https://play.google.com/store/apps/details?id=com.myfitnesspal.andro
 - Informes físicos y nutricionales.
 
 ## Screenshots de la aplicación:
-![](https://i.imgur.com/LnIXJgx.jpg)
-![](https://i.imgur.com/WsBY5bB.jpg)
-![](https://i.imgur.com/vrSZmY9.jpg)
-![](https://i.imgur.com/HjyLJ2r.jpg)
 
+<img src="https://i.imgur.com/LnIXJgx.jpg" width="40%">
+<img src="https://i.imgur.com/WsBY5bB.jpg" width="40%">
+<img src="https://i.imgur.com/vrSZmY9.jpg" width="40%">
+<img src="https://i.imgur.com/HjyLJ2r.jpg" width="40%">
 
 # Tasty
 ## Descripción general
@@ -213,11 +214,10 @@ Referencia: https://play.google.com/store/apps/details?id=com.buzzfeed.tasty
 - Guardar recetas para poder consultarlas después.
 
 ## Screenshots de la aplicación:
-![](https://i.imgur.com/Hxboyhj.jpg)
-![](https://i.imgur.com/xuIIDIp.jpg)
-![](https://i.imgur.com/K9okAPM.jpg)
-![](https://i.imgur.com/zeNzDUS.jpg)
-
+<img src="https://i.imgur.com/Hxboyhj.jpg" width="40%">
+<img src="https://i.imgur.com/xuIIDIp.jpg" width="40%">
+<img src="https://i.imgur.com/K9okAPM.jpg" width="40%">
+<img src="https://i.imgur.com/zeNzDUS.jpg" width="40%">
 
 # ¡Bueno para Mi!
 
@@ -235,10 +235,10 @@ Referencia: https://play.google.com/store/apps/details?id=com.buenoparami.com
 - Información del fabricante.
 
 ## Screenshots de la aplicación:
-![](https://i.imgur.com/MlhZDr8.jpg)
-![](https://i.imgur.com/rbpKcFM.jpg)
-![](https://i.imgur.com/Lb1d0sd.jpg)
-![](https://i.imgur.com/kCdqs2m.jpg)
+<img src="https://i.imgur.com/MlhZDr8.jpg" width="40%">
+<img src="https://i.imgur.com/rbpKcFM.jpg" width="40%">
+<img src="https://i.imgur.com/Lb1d0sd.jpg" width="40%">
+<img src="https://i.imgur.com/kCdqs2m.jpg" width="40%">
 
 # myHEALTH WATCHER
 ## Descripción general
@@ -256,11 +256,11 @@ https://play.google.com/store/apps/details?id=com.healthwatcher.myhealthwatcher
 - Apartado para recibir sugerencias de los usuarios.
 
 ## Screenshots de la aplicación:
-![](https://i.imgur.com/itbNUS7.jpg)
-![](https://i.imgur.com/c6LiFeh.jpg)
-![](https://i.imgur.com/YunqqzF.jpg)
-![](https://i.imgur.com/hPYQ9zY.jpg)
-![](https://i.imgur.com/PgypjSf.jpg)
-![](https://i.imgur.com/akSOGCA.jpg)
-![](https://i.imgur.com/tcC7TCw.jpg)
+<img src="https://i.imgur.com/itbNUS7.jpg" width="40%">
+<img src="https://i.imgur.com/c6LiFeh.jpg" width="40%">
+<img src="https://i.imgur.com/YunqqzF.jpg" width="40%">
+<img src="https://i.imgur.com/hPYQ9zY.jpg" width="40%">
+<img src="https://i.imgur.com/PgypjSf.jpg" width="40%">
+<img src="https://i.imgur.com/akSOGCA.jpg" width="40%">
+<img src="https://i.imgur.com/tcC7TCw.jpg" width="40%">
 
