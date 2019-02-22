@@ -79,7 +79,7 @@ Así mismo permite categorizar estas recetas según su tipo, y comentar las de o
 Actualmente se encuentra en la versión 5.1.1. Ha sido desarrollada por QUE COCINO HOY WEB S.L.
 
 ## Screenshots de la aplicación:
-<img src="https://imgur.com/58c7332e-e6f1-4581-b13a-c0e62f77cbcb.jpeg" width="40%">
+<img src="https://imgur.com/58c7332e-e6f1-4581-b13a-c0e62f77cbcb.jpg" width="40%">
 <img src="https://i.imgur.com/indzBkX.jpg" width="40%">
 <img src="https://i.imgur.com/jkYeL0s.jpg" width="40%">
 <img src="https://i.imgur.com/4M9lcQv.jpg" width="40%">
