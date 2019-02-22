@@ -21,6 +21,7 @@ Por último, el sistema proporciona, en su version _premium_ (por 4.99€), los 
 * Sincronización de recetas en todos tus dispositivos
 
 ## Screenshots de la aplicación:
+<img src="https://imgur.com/LdUaj9X.png" width="40%">
 ![](https://imgur.com/LdUaj9X.png | width=100)
 ![](https://imgur.com/79H5Sha.png | width=100)
 ![](https://imgur.com/GXilbZP | width=100)
