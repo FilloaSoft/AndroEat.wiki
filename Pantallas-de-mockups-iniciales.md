@@ -8,7 +8,7 @@ A continuación se listan los mockups que han sido diseñados utilizando la herr
 
 En la página de detalles del producto el usuario podrá ver los ingredientes de los cuales está compuesto el producto que ha escaneado. También contará información de posibles alérgenos o intolerancias que pueda provocar.
 Mediante los botones de añadir y quitar, el usuario podrá incorporar el producto a su cesta, o bien rechazarlo.
-<img src="https://i.imgur.com/RH2Yyd9.png" width="75%">
+<img src="https://i.imgur.com/RH2Yyd9.png" width="40%">
 
 ## Mockups en Android Studio
 
