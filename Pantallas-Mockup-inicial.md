@@ -1,1 +1,0 @@
-Cada membro do equipo deseñará co editor de UIs de Android Studio unha pantalla de mockup (sen implementar funcionalidades).
