@@ -11,8 +11,20 @@ Mediante los botones de añadir y quitar, el usuario podrá incorporar el produc
 
 <img src="https://i.imgur.com/RH2Yyd9.png" width="40%">
 
+En esta página se exponen los prototipos diseñados para las distintas páginas que componen la aplicación.
+
+### Cesta
+En esta pantalla el usuario podrá visualizar los productos que tiene añadidos a la cesta. A partir de una selección de los mismos podrá buscar recetas (aplicando una serie de filtros) que contengas dichos productos. Además, desde esta pantalla el usuario podrá añadir nuevos artículos a la cesta, ya sea escaneando o buscando mediante texto.
+
+<img src="https://imgur.com/ivj9Hw4.png" width="40%">
+<img src="https://imgur.com/QyxH4MK.png" width="40%">
+
+
 ## Mockups en Android Studio
 
 En este apartado se mostrará el resultado de la implementación de las pantallas utilizando la herramienta Android Studio:
 
+### Cesta
+Elementos como listas personalizadas (imagen + texto), botones en la menu bar, o el color del bottom navigation menu se definirán programáticamente.
 
+<img src="https://imgur.com/0IIAvA6.png" width="40%">
