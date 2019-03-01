@@ -30,6 +30,11 @@ En esta pantalla el usuario puede ver un listado de sus recetas favoritas. Adem�
 
 <img src="https://i.imgur.com/1uzYJzl.png" width="40%">
 
+### Perfil de usuario
+En esta pantalla el usuario puede ver su área personal, donde puede realizar ajustes, ver estadísticas de su perfil y su actividad reciente
+
+<img src="https://i.imgur.com/y7uC4WK.png" width="40%">
+
 
 
 ## Mockups en Android Studio
