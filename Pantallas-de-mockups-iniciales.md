@@ -36,7 +36,7 @@ Esta es la pantalla que ve el usuario nada más acceder a la aplicación. Aquí 
 ### Mis recetas favoritas
 En esta pantalla el usuario puede ver un listado de sus recetas favoritas. Además, podrá pinchar en cada una de ellas y ver sus detalles, o pulsar el botón + para buscar recetas.
 
-<img src="https://i.imgur.com/1uzYJzl.png" width="40%">
+<img src="https://i.imgur.com/1uzYJzl.png" width="80%">
 
 ### Pasos Recetas
 En esta visualización, el usuario puede seguir paso a paso las indicaciones para preparar la receta elegida. Puede contener imágenes, videos u otros elementos multimedia útiles para el tutorial.
@@ -62,7 +62,7 @@ Elementos como listas personalizadas (imagen + texto), botones en la menu bar, o
 ### Pantalla Principal (Home)
 El diseño de la lista de mis recetas (imagen + texto) se definirá programáticamente.
 
-<img src="https://i.imgur.com/L7SeVhV.png" width="40%">
+<img src="https://i.imgur.com/L7SeVhV.png" width="80%">
 
 ## Pasos de receta
 
