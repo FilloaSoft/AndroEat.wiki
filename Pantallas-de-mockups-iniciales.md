@@ -30,15 +30,7 @@ En esta pantalla el usuario puede ver un listado de sus recetas favoritas. Adem�
 
 <img src="https://i.imgur.com/1uzYJzl.png" width="40%">
 
-### Login
-En esta pantalla el usuario puede hacer login con su usuario y contraseña. 
 
-<img src="https://i.imgur.com/jJWqAGw.png" width="40%">
-
-### Registro
-En esta pantalla el usuario puede registrarse. Es necesario añadir nombre de usuario, email y 2 veces la password. 
-
-<img src="https://i.imgur.com/0QlQk8P.png" width="40%">
 
 ## Mockups en Android Studio
 
@@ -49,7 +41,7 @@ Elementos como listas personalizadas (imagen + texto), botones en la menu bar, o
 
 <img src="https://imgur.com/0IIAvA6.png" width="40%">
 
-### Mis recetas
+### Pantalla Principal (Home)
 El diseño de la lista de mis recetas (imagen + texto) se definirá programáticamente.
 
 <img src="https://i.imgur.com/HN0Venv.png" width="40%">
@@ -58,6 +50,3 @@ El diseño de la lista de mis recetas (imagen + texto) se definirá programátic
 
 <img src="https://imgur.com/4GBjhHq.png" width="40%">
 
-## Login
-
-<img src="https://i.imgur.com/ZDPHELn.png" width="40%">
