@@ -44,7 +44,7 @@ Elementos como listas personalizadas (imagen + texto), botones en la menu bar, o
 ### Pantalla Principal (Home)
 El diseño de la lista de mis recetas (imagen + texto) se definirá programáticamente.
 
-<img src="https://i.imgur.com/HN0Venv.png" width="40%">
+<img src="https://i.imgur.com/L7SeVhV.png" width="40%">
 
 ## Pasos de receta
 
