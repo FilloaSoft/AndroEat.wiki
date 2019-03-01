@@ -22,7 +22,14 @@ En esta pantalla el usuario podrá visualizar los productos que tiene añadidos 
 
 ### Pantalla principal
 Esta es la pantalla que ve el usuario nada más acceder a la aplicación. Aquí este podrá visualizar las recetas más populares. Además, podrá pinchar en cada una de ellas y ver sus detalles, o pulsar el botón Find para buscar recetas.
+
 <img src="https://i.imgur.com/YXs6dTi.png" width="40%">
+
+### Mis recetas favoritas
+En esta pantalla el usuario puede ver un listado de sus recetas favoritas. Además, podrá pinchar en cada una de ellas y ver sus detalles, o pulsar el botón + para buscar recetas.
+
+<img src="https://i.imgur.com/1uzYJzl.png" width="40%">
+
 
 
 ## Mockups en Android Studio
