@@ -72,3 +72,10 @@ El diseño de la lista de mis recetas (imagen + texto) se definirá programátic
 
 <img src="https://i.imgur.com/J9dVaCN.png" width="40%">
 
+## Login
+
+<img src="https://i.imgur.com/ZDPHELn.png" width="40%">
+
+## Registro
+
+<img src="https://i.imgur.com/6EnuvH3.png" width="40%">
