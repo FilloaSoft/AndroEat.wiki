@@ -4,6 +4,14 @@ La presente página nos muestra un primer diseño de las pantallas que se podrá
 
 A continuación se listan los mockups que han sido diseñados utilizando la herramienta gráfica Marvel:
 
+### Escanear
+En esta pantalla se ofrece al usuario la posibilidad de escanear un producto o un código de barras. El escaneado de código de barras tratará de reconocer el código y ofrecer los detalles del producto concreto. El escaneado de producto tratará de reconocer un producto que no disponga de código de barras para permitir al usuario agregar ingredientes como piezas de fruta, por ejemplo.
+
+Se muestran en esta misma sección las capturas correspondientes a la pantalla de selección de escaneado y a la propia pantalla de escaneado, que tendrá el mismo aspecto tanto para una opción como para otra (en este caso se muestra la opción de código de barras).
+
+<img src="https://imgur.com/8TZJ45c.png" width="40%">
+<img src="https://imgur.com/NIa5ZJf.png" width="40%">
+
 ### Detalles de producto
 
 En la página de detalles del producto el usuario podrá ver los ingredientes de los cuales está compuesto el producto que ha escaneado. También contará información de posibles alérgenos o intolerancias que pueda provocar.
