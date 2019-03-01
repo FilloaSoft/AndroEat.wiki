@@ -30,6 +30,11 @@ En esta pantalla el usuario puede ver un listado de sus recetas favoritas. Adem�
 
 <img src="https://i.imgur.com/1uzYJzl.png" width="40%">
 
+### Pasos Recetas
+En esta visualización, el usuario puede seguir paso a paso las indicaciones para preparar la receta elegida. Puede contener imágenes, videos u otros elementos multimedia útiles para el tutorial.
+
+<img src="https://i.imgur.com/aS3pTzZ.png" width="40%">
+
 ### Perfil de usuario
 En esta pantalla el usuario puede ver su área personal, donde puede realizar ajustes, ver estadísticas de su perfil y su actividad reciente
 
