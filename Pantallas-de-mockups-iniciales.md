@@ -7,13 +7,13 @@ A continuación se listan los mockups que han sido diseñados utilizando la herr
 ### Login
 En esta pantalla el usuario puede hacer login con usuario y contraseña.
 
-<img src="https://i.imgur.com/jJWqAGw.png" width="40%">
+<img src="https://i.imgur.com/jJWqAGw.png" width="50%">
 
 ### Registro 
 
 En esta pantalla el usuario se puede registrar, es necesario añadir el nombre de usuario, email y repetir la contraseña 2 veces.
 
-<img src="https://i.imgur.com/0QlQk8P.png" width="40%">
+<img src="https://i.imgur.com/0QlQk8P.png" width="50%">
 
 ### Escanear
 En esta pantalla se ofrece al usuario la posibilidad de escanear un producto o un código de barras. El escaneado de código de barras tratará de reconocer el código y ofrecer los detalles del producto concreto. El escaneado de producto tratará de reconocer un producto que no disponga de código de barras para permitir al usuario agregar ingredientes como piezas de fruta, por ejemplo.
