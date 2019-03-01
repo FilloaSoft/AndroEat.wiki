@@ -40,3 +40,8 @@ En este apartado se mostrará el resultado de la implementación de las pantalla
 Elementos como listas personalizadas (imagen + texto), botones en la menu bar, o el color del bottom navigation menu se definirán programáticamente.
 
 <img src="https://imgur.com/0IIAvA6.png" width="40%">
+
+### Mis recetas
+El diseño de la lista de mis recetas (imagen + texto) se definirá programáticamente.
+
+
