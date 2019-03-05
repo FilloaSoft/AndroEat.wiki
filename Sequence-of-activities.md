@@ -16,4 +16,4 @@ En la parte inferior de todas las pantallas, el usuario siempre contará con un 
 
 El flujo de pantallas, obviando los accesos directos ofrecidos por el menú inferior, sería el siguiente:
 
-<img src="https://i.imgur.com/SKZunLG.png" width="50%">
+<img src="https://i.imgur.com/SKZunLG.png" width="100%">
