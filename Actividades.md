@@ -15,7 +15,9 @@ En la parte inferior de todas las pantallas, el usuario siempre contará con un 
 
 La relación entre las diferentes actividades se indica en el siguiente diagrama:
 
+
 <img src="https://i.imgur.com/SKZunLG.png" width="100%">
+
 
 ## Ciclo de vida
 
