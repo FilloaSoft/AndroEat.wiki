@@ -5,7 +5,7 @@ En esta página se describen las diferentes actividades de AndroEat. Se indican 
 
 Cada vez que un usuario inicie la aplicación, se cargará la pantalla de recetas.
 
-<img src="https://i.imgur.com/n3E4dhC.png" width="50%">
+<img src="https://i.imgur.com/n3E4dhC.png" width="30%">
 
 En la parte inferior de todas las pantallas, el usuario siempre contará con un menú que le ofrecerá un acceso directo a:
 * Recetas
