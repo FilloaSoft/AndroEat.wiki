@@ -14,6 +14,6 @@ En esta página se describen las diferentes actividades de AndroEat. Se indican 
 * onPause:
 * onStop:
   * Cachear resultado de recetas principales para evitar llamadas al servidor que ralentizan el flujo de ejecución de la aplicación en la ventana principal.
-*onDestroy:
+* onDestroy:
 
 ## Interacción
