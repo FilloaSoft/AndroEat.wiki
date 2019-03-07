@@ -4,7 +4,7 @@ En esta página se describen las diferentes actividades de AndroEat. Se indican 
 ## Ciclo de vida
 
 ### Recetas (Home)
-* onCreate: 
+* **** onCreate: 
   * Conectar datos que no requieren de peticiones pesadas al servidor con sus representaciones visuales (como los botones de filtrar, etc).
 * onStart:
 * onResume:
