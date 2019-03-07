@@ -131,7 +131,7 @@ En esta página se describen las diferentes actividades de AndroEat. Se indican 
 * **onPause**:
 * **onStop**:
 * **onDestroy**:
-  * Edición perfil usuario:
+### Edición perfil usuario:
 * **onCreate**: 
   * Conectar elementos con sus representaciones visuales, por ejemplo formularios, botones de edición, etc.
 * **onStart**:
