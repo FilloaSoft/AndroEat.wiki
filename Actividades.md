@@ -5,15 +5,15 @@ En esta página se describen las diferentes actividades de AndroEat. Se indican 
 
 ### Recetas (Home)
 * onCreate: 
-** Conectar datos que no requieren de peticiones pesadas al servidor con sus representaciones visuales (como los botones de filtrar, etc).
+  * Conectar datos que no requieren de peticiones pesadas al servidor con sus representaciones visuales (como los botones de filtrar, etc).
 * onStart:
 * onResume:
-** Evaluar si las recetas del menú inicial están cacheadas
-** Realizar petición a la API de recetas para traer la información al usuario.
-** Conectar los datos recuperados con sus representaciones visuales.
+  * Evaluar si las recetas del menú inicial están cacheadas
+  * Realizar petición a la API de recetas para traer la información al usuario.
+  * Conectar los datos recuperados con sus representaciones visuales.
 * onPause:
 * onStop:
-** Cachear resultado de recetas principales para evitar llamadas al servidor que ralentizan el flujo de ejecución de la aplicación en la ventana principal.
+  * Cachear resultado de recetas principales para evitar llamadas al servidor que ralentizan el flujo de ejecución de la aplicación en la ventana principal.
 *onDestroy:
 
 ## Interacción
