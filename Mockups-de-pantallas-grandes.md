@@ -20,7 +20,9 @@ Las pantallas de dispositivos de pantallas grandes tendrán el siguiente aspecto
 
 ### Lista de productos y detalle producto (Basket)
 
-<img src="https://i.imgur.com/" width="50%">
+<img src="https://i.imgur.com/1IKnfcp.png" width="75%">
+
+<img src="https://i.imgur.com/fAB94Iw.png" width="75%">
 
 ### Perfil de usuario (Profile)
 
