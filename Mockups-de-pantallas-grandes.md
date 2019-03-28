@@ -26,6 +26,6 @@ Las pantallas de dispositivos de pantallas grandes tendrán el siguiente aspecto
 
 ### Perfil de usuario (Profile)
 
-<img src="https://i.imgur.com/" width="50%">
+<img src="https://i.imgur.com/oPgliqw" width="75%">
 
 Las demás pantallas el mismo diseño, pero distribuido con mayor amplitud en la pantalla.
