@@ -14,7 +14,7 @@ Las pantallas de dispositivos de pantallas grandes tendrán el siguiente aspecto
 
 ### Lista de recetas y detalle de receta (Home y Favorites)
 
-<img src="https://i.imgur.com/Ktv4ElZ.png" width="50%">
+<img src="https://i.imgur.com/Ktv4ElZ.png" width="75%">
 
 ### Lista de productos y detalle producto (Basket)
 
