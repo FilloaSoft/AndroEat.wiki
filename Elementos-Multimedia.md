@@ -1,6 +1,6 @@
 En esta página se indican los elementos multimedia que se emplearán en AndroEat.
 
-En este caso en concreto será únicamente la cámara, puesto que es el único elemento multimedia identificado como necesario para el funcionamiento definido para la aplicación.
+En este caso en concreto se detallará el uso de la cámara, puesto que es el único elemento multimedia identificado como necesario para el funcionamiento definido para la aplicación.
 
 # Cámara
 
