@@ -4,10 +4,14 @@ Cabe destacar que no realizamos la integración de la geolocalización, pues no 
 # Configuración de Firebase
 En primer lugar, creamos el proyecto FilloaSoft en la consola de Firebase. 
 
+<img src="https://imgur.com/9O2kYIU" width="30%">
+
 *Firebase Auth es un servicio que puede autenticar los usuarios utilizando únicamente código del lado del cliente. Además, incluye un sistema de administración de usuarios, por el cual se puede habilitar la autenticación de usuarios con email y contraseña que se almacenarán en Firebase.*
 
 
 A continuación, agregamos Firebase a nuestra aplicación Android, descargándonos el fichero "google-services.json" con la clave SHA1 de la misma, permitiendo así que esta se conecte y enlace con Firebase al ser ejecutada. Añadimos también las dependencias necesarias en build.gradle del proyecto y de app, así como el ID del cliente para establecer dicha conexión.
+
+<img src="https://imgur.com/ifusmUM" width="30%">
 
 # Autenticación mediante el acceso con Google en Android
 
@@ -20,6 +24,7 @@ Mediante la llamada a *FirebaseAuth.getInstance().getCurrentUser()* obtenemos la
 En nuestro caso hemos decidido extraerlos y persistirlos en Base de Datos como usuario interno de la aplicación, pudiendo así tener un perfil asociado.
 
 
+<img src="https://imgur.com/UbZ4gCR" width="30%">
 
  
 
