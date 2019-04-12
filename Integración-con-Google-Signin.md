@@ -33,5 +33,8 @@ En nuestro caso hemos decidido extraerlos y persistirlos en Base de Datos como u
 
 <img src="https://i.imgur.com/O6t7LnC.jpg" width="50%">
 
+# Configuración necesaria durante desarrollo
+
+Finalmente cabe mencionar que durante desarrollo, cada desarrollador debe asociar su clave SHA1 generada con un generador de claves a su IDE android-studio, y añadirla en la consola de Firebase, para que la aplicación se conecte a Firebase al ser ejecutada.
 
 
