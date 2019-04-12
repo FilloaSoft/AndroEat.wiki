@@ -29,9 +29,9 @@ En nuestro caso hemos decidido extraerlos y persistirlos en Base de Datos como u
  Como podemos observar en la imagen, el acceso de los diferentes usuarios de Gmail a nuestra aplicación aparece en la consola de Firebase.
 
 # Pantallas relacionadas
-<img src="https://i.imgur.com/mF7qAFc.jpg" width="80%">
+<img src="https://i.imgur.com/mF7qAFc.jpg" width="50%">
 
-<img src="https://i.imgur.com/O6t7LnC.jpg" width="80%">
+<img src="https://i.imgur.com/O6t7LnC.jpg" width="50%">
 
 
 
