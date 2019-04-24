@@ -37,4 +37,3 @@ El grueso de la información de la herramienta estará almacenada en el lado ser
 * Composición de producto
 * Información nutricional de producto
 
-Las tablas nombradas tendrán un esquema de relaciones como el que se muestra a continuación:
