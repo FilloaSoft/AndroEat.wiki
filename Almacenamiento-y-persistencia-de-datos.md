@@ -23,20 +23,20 @@ El grueso de la información de la herramienta estará almacenada en el lado ser
 ## Datos a persistir
 
 * Tablas de información de usuarios
-** Usuario
-** Información básica
-** Recetas favoritas
-** Cestas
-** Códigos escaneados
-** Alergias
-** Dietas
+ - Usuario
+ - Información básica
+ - Recetas favoritas
+ - Cestas
+ - Códigos escaneados
+ - Alergias
+ - Dietas
 * Tablas de recetas
-** Recetas
-** Pasos de receta
-** Información nutricional de receta
-** Ingredientes de receta
-** Productos
-** Composición de producto
-** Información nutricional de producto
+ - Recetas
+ - Pasos de receta
+ - Información nutricional de receta
+ - Ingredientes de receta
+ - Productos
+ - Composición de producto
+ - Información nutricional de producto
 
 Las tablas nombradas tendrán un esquema de relaciones como el que se muestra a continuación:
