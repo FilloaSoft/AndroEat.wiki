@@ -38,4 +38,4 @@ El grueso de la información de la herramienta estará almacenada en el lado ser
 * Información nutricional de producto
 
 Un primer esquema para la persistencia de datos en el servidor RapidEat sería el siguiente:
-<img src="https://i.imgur.com/VKxEM3t.png" width="80%">
+<img src="https://i.imgur.com/VKxEM3t.png" width="100%">
