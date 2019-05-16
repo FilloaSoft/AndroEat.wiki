@@ -33,8 +33,8 @@ Al pulsar sobre una de las recetas, se cargará la interfaz con sus detalles.
 
 Debido al volumen de información que se maneja en esta pantalla, se ha optado por repartir el contenido de la receta en tres apartados. No obstante, en todos ellos permanece constante la parte superior, en la que se ofrecen las siguientes funcionalidades:
 
-* Compartir: ofrece al usuario compartir el enlace de la receta por email, whatsapp, telegram, facebook, etc.
-* Añadir a favoritos: permite a un usuario añadir la receta a su lista de favoritos, la cual podrá consultar en la sección de favoritos siempre que la necesite.
+* Compartir: permite al usuario compartir el enlace de la receta por email, whatsapp, telegram, facebook, twitter, etc.
+* Añadir a favoritos: facilita al usuario incluir una receta a su lista de favoritos.
 
 Los apartados en los que se ha dividido la información de la receta son los siguientes:
 
@@ -58,7 +58,7 @@ En este último apartado se describe cada uno de los pasos a seguir para poder e
 
 ## Recetas favoritas
 
-En esta pantalla el usuario podrá mantener un listado con las recetas que haya marcado como favoritas. Esta opción le permite evitarse búsquedas innecesarias, ya que tendría de primera mano aquellas recetas en las que está interesado.
+En esta pantalla el usuario podrá mantener un listado con las recetas que haya marcado como favoritas. Esta opción permite tener de primera mano aquellas recetas en las que el usuario está interesado.
 
 [Captura recetas favoritas]
 
@@ -75,5 +75,15 @@ No es necesario seleccionar todos los productos añadidos a la cesta para realiz
 
 ## Búsqueda por voz
 
+La búsqueda por voz permite interactuar al usuario con un asistente de voz. El asistente es un intérprete de lenguaje natural que realiza búsquedas de recetas en función de lo que el usuario le diga. Como resultado de la búsqueda, se listarán los enlaces a las recetas que el asistente considera que coinciden con nuestra petición.
+
+[Captura de IA]
+
 ## Perfil de usuario
+
+El usuario tendrá la opción de utilizar su cuenta de Google para registrarse de forma cómoda y rápida.
+
+Una vez el usuario posee una cuenta registrada en AndroEat, podrá configurar sus preferencias de dietas y alergias. De este modo se evita que las búsquedas de recetas puedan ser prejudiciales para su salud, o que no coincidan con su dieta.
+
+[Captura de Profile]
 
