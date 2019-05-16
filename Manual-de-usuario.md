@@ -1,4 +1,4 @@
-En esta página se explicará el funcionamiento de la aplicación a lo largo de sus diferentes interfaces, para solventar posibles dudas y que cualquier usuario pueda comprender fácilmente su uso.
+En esta página se explicará el funcionamiento de la aplicación a lo largo de sus diferentes interfaces, para que cualquier usuario pueda comprender fácilmente su uso.
 
 ## Política de privacidad
 
@@ -31,3 +31,42 @@ Al pulsar sobre una de las recetas, se cargará la interfaz con sus detalles.
 
 ## Detalles de receta
 
+Debido al volumen de información que se maneja en esta pantalla, se ha optado por repartir el contenido de la receta en tres apartados. No obstante, en todos ellos permanece constante la parte superior, en la que se ofrecen las siguientes funcionalidades:
+
+* Compartir: ofrece al usuario compartir el enlace de la receta por email, whatsapp, telegram, facebook, etc.
+* Añadir a favoritos: permite a un usuario añadir la receta a su lista de favoritos, la cual podrá consultar en la sección de favoritos siempre que la necesite.
+
+Los apartados citados anteriormente son los siguientes:
+
+### Detalle de la receta
+
+En este apartado se muestran los aspectos básicos de la receta, como el tiempo de cocinado, los alérgenos e intolerancias y el enlace web donde ver la receta original.
+
+[Captura de detalles]
+
+### Ingredientes de la receta
+
+En este apartado aparece una lista con todo los ingredientes necesarios para llevar a cabo la receta.
+
+[Captura de ingredientes]
+
+### Pasos de la receta (How to)
+
+En este último apartado se describe cada uno de los pasos a seguir para poder elaborar con éxito la receta.
+
+[Captura de how to]
+
+## Recetas favoritas
+
+En esta pantalla el usuario podrá mantener un listado con las recetas que haya marcado como favoritas. Esta opción le permite evitarse búsquedas innecesarias, ya que tendría de primera mano aquellas recetas en las que está interesado.
+
+[Captura recetas favoritas]
+
+## Cesta de productos
+
+En la cesta de productos, el usuario podrá añadir productos e ingredientes para utilizarlos como filtros en las búsquedas de recetas. Dichos ingredientes o productos pueden ser añadidos de mediante diferentes modalidades:
+* Escaneo de código de barras
+* Imagen de producto/ingrediente
+* Búsqueda por texto
+
+[Captura de cesta]
