@@ -36,7 +36,7 @@ Debido al volumen de información que se maneja en esta pantalla, se ha optado p
 * Compartir: ofrece al usuario compartir el enlace de la receta por email, whatsapp, telegram, facebook, etc.
 * Añadir a favoritos: permite a un usuario añadir la receta a su lista de favoritos, la cual podrá consultar en la sección de favoritos siempre que la necesite.
 
-Los apartados citados anteriormente son los siguientes:
+Los apartados en los que se ha dividido la información de la receta son los siguientes:
 
 ### Detalle de la receta
 
@@ -70,3 +70,10 @@ En la cesta de productos, el usuario podrá añadir productos e ingredientes par
 * Búsqueda por texto
 
 [Captura de cesta]
+
+No es necesario seleccionar todos los productos añadidos a la cesta para realizar una búsqueda, sino que podemos realizar diferentes combinaciones de productos para observas los distintos resultados de recetas que podemos obtener.
+
+## Búsqueda por voz
+
+## Perfil de usuario
+
