@@ -4,7 +4,7 @@ En este caso en concreto se detallará el uso de la cámara, puesto que es el ú
 
 # Cámara
 
-La cámara se empleará para la identificación de productos, que podrán ser agregados a la cesta de la compra, mediante su código de barras.
+La cámara se empleará para la identificación de productos, que podrán ser agregados a la cesta de la compra, mediante su código de barras o mediante una foto que será enviada a un servidor central para su análisis y reconocimiento del producto.
 
 Para poder emplear correctamente esta funcionalidad serán necesarias las siguientes comprobaciones:
 1. Al iniciar la aplicación, se verificará que la cámara del dispositivo está disponible.
