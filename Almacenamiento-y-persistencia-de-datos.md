@@ -8,11 +8,12 @@ La aplicación AndroEat utiliza información estrechamente relacionada con los u
 
 ## Datos a persistir
 
-* Nombre de usuario y contraseña
+* Nombre de usuario
 * Información básica (email, peso, altura, fecha de nacimiento, etc.)
 * Dieta
 * Alergias o intolerancias
 * Recetas favoritas
+* Imágenes
 
 La herramienta AndroEat deberá estar preparada para poder manejar la información de varios usuarios en el caso de que el dispositivo que se utilice sea compartido por varias personas.
 
