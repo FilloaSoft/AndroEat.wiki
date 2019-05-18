@@ -4,7 +4,7 @@ En esta página se explicará el funcionamiento de la aplicación a lo largo de 
 
 Para que un usuario pueda utilizar la aplicación AndroEat, primero deberá aceptar su política de privacidad. Al arrancar la herramienta por primera vez, se cargará la pantalla de EULA (End User License Agreement). En ella, se verá el texto con las condiciones de uso  y la política de privacidad de datos. El usuario deberá pulsar en el botón de aceptación de condiciones para poder continuar.
 
-<img src="https://imgur.com/" width="90%">
+<img src="https://imgur.com/vt9VxUZ.png" width="30%">
 
 Los usuarios pueden acceder a diferentes bloques funcionales aunque no se registren en la plataforma AndroEat, pero se recomienda el registro para aprovechar todo su potencial.
 
@@ -77,7 +77,7 @@ No es necesario seleccionar todos los productos añadidos a la cesta para realiz
 
 La búsqueda por voz permite interactuar al usuario con un asistente de voz. El asistente es un intérprete de lenguaje natural que realiza búsquedas de recetas en función de lo que el usuario le diga. Está configurado para detectar cualquier idioma de entrada, aunque, por el momento, las respuestas solo se devuelven en inglés.
 
-<img src="https://imgur.com/mTOWIsd.png" width="30%"> <img src="https://imgur.com/LCxYExn.png" width="30%">
+<img src="https://imgur.com/vryiQw0.png" width="30%">
 
 Los usuarios podrán realizar diferentes opciones de búsqueda, por ejemplo una receta con algún ingrediente, o la cantidad de calorías que puede tiene un alimento.
 
