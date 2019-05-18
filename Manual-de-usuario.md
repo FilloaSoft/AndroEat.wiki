@@ -38,7 +38,7 @@ Debido al volumen de información que se maneja en esta pantalla, se ha optado p
 
 Los apartados en los que se ha dividido la información de la receta son los siguientes:
 
-### Detalle de la receta
+### Detalles de la receta
 
 En este apartado se muestran los aspectos básicos de la receta, como el tiempo de cocinado, los alérgenos e intolerancias y el enlace web donde ver la receta original.
 
