@@ -91,4 +91,4 @@ Una vez el usuario posee una cuenta registrada en AndroEat, podrá configurar su
 
 <img src="https://imgur.com/e1KQdCM.png" width="30%">
 
-¡Esperamos que disfrutes de nuestra App de recetas AndroEat!
+¡Esperamos que disfrutes de AndroEat, tu App de recetas!
