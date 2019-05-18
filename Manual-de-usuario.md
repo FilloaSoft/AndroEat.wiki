@@ -25,7 +25,7 @@ El usuario contará con estos accesos directos para acceder a las distintas func
 
 En la pantalla de inicio de AndroEat el usuario podrá ver una selección de recetas aleatorias. En el caso de que el usuario se encuentre registrado, se tendrá en cuenta las preferencias a nivel de dieta o alergias para realizar dicha búsqueda de recetas. Haciendo clic sobre el botón de buscar recetas, la aplicación cargará nuevas recetas.
 
-<img src="https://imgur.com/XFnBXzk" width="60%">
+<img src="https://imgur.com/XFnBXzk.png" width="60%">
 
 Al pulsar sobre una de las recetas, se cargará la interfaz con sus detalles.
 
@@ -42,25 +42,25 @@ Los apartados en los que se ha dividido la información de la receta son los sig
 
 En este apartado se muestran los aspectos básicos de la receta, como el tiempo de cocinado, los alérgenos e intolerancias y el enlace web donde ver la receta original.
 
-<img src="https://imgur.com/Xy2AV0T" width="60%">
+<img src="https://imgur.com/Xy2AV0T.png" width="60%">
 
 ### Ingredientes de la receta
 
 En este apartado aparece una lista con todo los ingredientes necesarios para llevar a cabo la receta.
 
-<img src="https://imgur.com/0BYFb3o" width="60%">
+<img src="https://imgur.com/0BYFb3o.png" width="60%">
 
 ### Pasos de la receta (How to)
 
 En este último apartado se describe cada uno de los pasos a seguir para poder elaborar con éxito la receta.
 
-<img src="https://imgur.com/0BYFb3o" width="60%">
+<img src="https://imgur.com/0BYFb3o.png" width="60%">
 
 ## Recetas favoritas
 
 En esta pantalla el usuario podrá mantener un listado con las recetas que haya marcado como favoritas. Esta opción permite tener de primera mano aquellas recetas en las que el usuario está interesado.
 
-<img src="https://imgur.com/kqNAFvV" width="60%"> <img src="https://imgur.com/FAg7cQP" width="60%">
+<img src="https://imgur.com/kqNAFvV.png" width="60%"> <img src="https://imgur.com/FAg7cQP.png" width="60%">
 
 ## Cesta de productos
 
@@ -77,7 +77,7 @@ No es necesario seleccionar todos los productos añadidos a la cesta para realiz
 
 La búsqueda por voz permite interactuar al usuario con un asistente de voz. El asistente es un intérprete de lenguaje natural que realiza búsquedas de recetas en función de lo que el usuario le diga. Está configurado para detectar cualquier idioma de entrada, aunque, por el momento, las respuestas solo se devuelven en inglés.
 
-<img src="https://imgur.com/mTOWIsd" width="60%"> <img src="https://imgur.com/LCxYExn" width="60%">
+<img src="https://imgur.com/mTOWIsd.png" width="60%"> <img src="https://imgur.com/LCxYExn.png" width="60%">
 
 Los usuarios podrán realizar diferentes opciones de búsqueda, por ejemplo una receta con algún ingrediente, o la cantidad de calorías que puede tiene un alimento.
 
@@ -85,9 +85,9 @@ Los usuarios podrán realizar diferentes opciones de búsqueda, por ejemplo una 
 
 El usuario tendrá la opción de utilizar su cuenta de Google para registrarse de forma cómoda y rápida.
 
-<img src="https://imgur.com/6UGVKeX" width="60%">
+<img src="https://imgur.com/6UGVKeX.png" width="60%">
 
 Una vez el usuario posee una cuenta registrada en AndroEat, podrá configurar sus preferencias de dietas y alergias. De este modo se evita que las búsquedas de recetas puedan ser prejudiciales para su salud, o que no coincidan con su dieta.
 
-<img src="https://imgur.com/e1KQdCM" width="60%">
+<img src="https://imgur.com/e1KQdCM.png" width="60%">
 
