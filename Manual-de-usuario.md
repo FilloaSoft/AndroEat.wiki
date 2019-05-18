@@ -75,7 +75,7 @@ No es necesario seleccionar todos los productos añadidos a la cesta para realiz
 
 ## Búsqueda por voz
 
-La búsqueda por voz permite interactuar al usuario con un asistente de voz. El asistente es un intérprete de lenguaje natural que realiza búsquedas de recetas en función de lo que el usuario le diga. Está configurado para detectar cualquier idioma de entrada, aunque, por el momento, las respuestas solo se devuelven en inglés.
+La búsqueda por voz permite interactuar al usuario con un asistente de voz. El asistente es un intérprete de lenguaje natural que realiza recomendaciones en función de lo que el usuario le diga. Está configurado para detectar cualquier idioma de entrada, aunque, por el momento, las respuestas solo se devuelven en inglés.
 
 <img src="https://imgur.com/vryiQw0.png" width="60%">
 
