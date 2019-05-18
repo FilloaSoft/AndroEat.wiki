@@ -17,7 +17,7 @@ Para moverse entre los diferentes apartados de la plataforma, se ha diseñado un
 * Asistente de voz (Ask)
 * Perfil de usuario (Profile)
 
-[Imagen del la barra de navegación]
+<img src="https://imgur.com/WMSTqaS.png" width="50%">
 
 El usuario contará con estos accesos directos para acceder a las distintas funcionalidades incluidas en cada una de las secciones de AndroEat.
 
