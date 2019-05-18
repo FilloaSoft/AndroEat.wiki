@@ -77,7 +77,7 @@ No es necesario seleccionar todos los productos añadidos a la cesta para realiz
 
 La búsqueda por voz permite interactuar al usuario con un asistente de voz. El asistente es un intérprete de lenguaje natural que realiza búsquedas de recetas en función de lo que el usuario le diga. Está configurado para detectar cualquier idioma de entrada, aunque, por el momento, las respuestas solo se devuelven en inglés.
 
-<img src="https://imgur.com/vryiQw0.png" width="30%">
+<img src="https://imgur.com/vryiQw0.png" width="60%">
 
 Los usuarios podrán realizar diferentes opciones de búsqueda, por ejemplo una receta con algún ingrediente, o la cantidad de calorías que puede tiene un alimento.
 
