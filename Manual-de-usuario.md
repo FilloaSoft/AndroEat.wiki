@@ -67,12 +67,15 @@ En esta pantalla el usuario podrá mantener un listado con las recetas que haya 
 En la cesta de productos, el usuario podrá añadir productos e ingredientes para utilizarlos como filtros en las búsquedas de recetas. Dichos ingredientes o productos pueden ser añadidos de mediante diferentes modalidades:
 
 * Imagen de producto/ingrediente
+
 <img src="https://imgur.com/6t2FK3I.png" width="30%"> <img src="https://imgur.com/OCpxd6a.png" width="30%">
 
 * Escaneo de código de barras
+
 <img src="https://imgur.com/B2WlCoQ.png" width="30%"> <img src="https://imgur.com/3yS3Z4A.png" width="30%">
 
 * Búsqueda por texto
+
 <img src="https://imgur.com/NzzD6MG.png" width="30%"> <img src="https://imgur.com/42iZIyT.png" width="30%">
 
 No es necesario seleccionar todos los productos añadidos a la cesta para realizar una búsqueda. Podemos realizar diferentes combinaciones de productos para obtener distintos resultados de recetas.
