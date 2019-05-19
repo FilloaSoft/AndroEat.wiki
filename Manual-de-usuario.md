@@ -72,7 +72,7 @@ En la cesta de productos, el usuario podrá añadir productos e ingredientes par
 
 * Escaneo de código de barras
 
-<img src="https://imgur.com/B2WlCoQ.png" width="30%"> <img src="https://imgur.com/3yS3Z4A.png" width="30%">
+<img src="https://i.imgur.com/B2WlCoQ.jpg?1" width="30%"> <img src="https://imgur.com/3yS3Z4A.png" width="30%">
 
 * Búsqueda por texto
 
